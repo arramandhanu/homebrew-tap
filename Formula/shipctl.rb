@@ -1,10 +1,10 @@
 class Shipctl < Formula
   desc "Professional Docker deployment automation tool"
   homepage "https://github.com/arramandhanu/shipctl"
-  url "https://github.com/arramandhanu/shipctl/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "fc2c87fd536ded2203389deb0d3342535d567d7799240ee3bf9597bfe85cc9c9"
+  url "https://github.com/arramandhanu/shipctl/archive/refs/tags/v0.8.1.tar.gz"
+  sha256 "ddef753de105e1be4831fdaa69fc6da05e10df9b6d514db4df233500e88deccb"
   license "MIT"
-  version "0.8.0"
+  version "0.8.1"
 
   depends_on "bash"
   depends_on "git"
